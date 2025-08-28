@@ -1,0 +1,72 @@
+[{
+  "_id": {
+    "$oid": "68afb1a28346c928cdd6803c"
+  },
+  "titulo": "El Padrino",
+  "anio": 1972,
+  "director": "Francis Ford Coppola",
+  "genero": [
+    "Crimen",
+    "Drama"
+  ],
+  "duracion_minutos": 175,
+  "calificacion": 9.2
+},
+{
+  "_id": {
+    "$oid": "68afb1a28346c928cdd6803d"
+  },
+  "titulo": "Pulp Fiction",
+  "anio": 1994,
+  "director": "Quentin Tarantino",
+  "genero": [
+    "Crimen",
+    "Drama"
+  ],
+  "duracion_minutos": 154,
+  "calificacion": 8.9
+},
+{
+  "_id": {
+    "$oid": "68afb1a28346c928cdd6803e"
+  },
+  "titulo": "El Señor de los Anillos: El retorno del Rey",
+  "anio": 2003,
+  "director": "Peter Jackson",
+  "genero": [
+    "Aventura",
+    "Drama",
+    "Fantasia"
+  ],
+  "duracion_minutos": 201,
+  "calificacion": 8.9
+},
+{
+  "_id": {
+    "$oid": "68afb1a28346c928cdd6803f"
+  },
+  "titulo": "Matrix",
+  "anio": 1999,
+  "director": "Lana Wachowski y Lilly Wachowski",
+  "genero": [
+    "Acción",
+    "Ciencia ficción"
+  ],
+  "duracion_minutos": 136,
+  "calificacion": 8.7
+},
+{
+  "_id": {
+    "$oid": "68afb1a28346c928cdd68040"
+  },
+  "titulo": "La La Land",
+  "anio": 2016,
+  "director": "Damien Chazelle",
+  "genero": [
+    "Comedia",
+    "Drama",
+    "Musical"
+  ],
+  "duracion_minutos": 128,
+  "calificacion": 8
+}]
